@@ -1,0 +1,10 @@
+^C:\USERS\ADARS\C++PROJECT\BUILD\CMAKEFILES\E161EC2EF722591C56B2802E73F34833\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/adars/c++project -BC:/Users/adars/c++project/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/adars/c++project/build/crow_app.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
